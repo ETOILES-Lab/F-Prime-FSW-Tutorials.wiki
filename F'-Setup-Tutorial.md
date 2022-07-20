@@ -86,6 +86,7 @@ Clone the F’ repository:
 ### Step 9:
 Install F’ Python requirements:
 	`pip3 install --upgrade fprime-tools fprime-gds`
+
 Beware of Warnings about PATH variables:
  `export PATH=$PATH:/insert_your_path/cmake/bin`
 	
