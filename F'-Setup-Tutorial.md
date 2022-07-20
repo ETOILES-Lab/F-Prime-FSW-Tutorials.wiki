@@ -1,5 +1,5 @@
 # F’ Basic Set Up Tutorial
-This tutorial was run on a virtual Linux machine on a windows laptop. This tutorial was adapted from [F’ Troubleshooting](https://nasa.github.io/fprime/INSTALL.html#Troubleshooting) with a few adjustments.
+This tutorial was run on a virtual Linux machine on a windows laptop. This tutorial was adapted from [F’ Troubleshooting](https://nasa.github.io/fprime/INSTALL.html#Troubleshooting) with a few adjustments. Last update: 01/11/22
 
 ## Requirements: 
 1.	Linux or Mac OS X operating system (or Windows Subsystem for Linux on Windows)
