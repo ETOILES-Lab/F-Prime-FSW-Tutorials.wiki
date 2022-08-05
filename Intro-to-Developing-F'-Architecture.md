@@ -4,7 +4,7 @@ There are few overall steps to follow when creating a new custom F' Architecture
 
 This guide only addresses step 1: High Level Design. We will discuss the following topics:
 1. Learning about [provided components from JPL](https://github.com/ETOILES-Lab/F-Prime-FSW-Tutorials/wiki/JPL-Provided-Components).
-2. Creating a list of the needed custom components.
+2. Creating a l[ist of the needed custom components](https://github.com/ETOILES-Lab/F-Prime-FSW-Tutorials/wiki/Create-a-List-of-Custom-Components).
 3. Creating a topology to visualize the connections.
 
 ### Background
