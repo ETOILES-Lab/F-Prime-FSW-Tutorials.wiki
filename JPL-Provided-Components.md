@@ -1,0 +1,7 @@
+# JPL Provided Components
+
+JPL provides several components that can be used in your own FSW architectures. There are a couple places to learn more about them. The first resource we used is the descriptions provided in the [introductory paper](https://trs.jpl.nasa.gov/handle/2014/48425) in section 2.4 on pages 8-9. These are short sentence descriptions of key components like the Command Dispatcher, Event Logger, and Telemetry Database. 
+
+The next resource is the [F´ Users Manual:](https://nasa.github.io/fprime/UsersGuide/guide.html) an in-depth description of F´ concepts is less focused on components in specific however provides more insight to how the commands, telemetry channels and ports play into an architecture.
+
+The best resource once you have become more familiar with F Prime (perhaps through the available [tutorials](https://nasa.github.io/fprime/Tutorials/README.html)), is within the F Prime Github (https://github.com/nasa/fprime). The available components are stored in the `/Svc` folder where each component gets its own folder. Within the folder the of a component, the explanation of the component, the ports available, and possible implementations are located in the `docs/sdd.md` file. Some components have sparse sdd.md files, then the best resource is the the `.fpp` file. An [example](https://github.com/nasa/fprime/blob/master/Svc/Framer/docs/sdd.md) of a very helpful `sdd.md` file is for the Framer component which add the necessary packet structure before sending data to downlink. 
