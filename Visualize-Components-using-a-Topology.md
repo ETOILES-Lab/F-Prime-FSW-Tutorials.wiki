@@ -1,4 +1,4 @@
-# Visualize Component using a Topology
+# Visualize Components using a Topology
 
 [Under Construction]
 
