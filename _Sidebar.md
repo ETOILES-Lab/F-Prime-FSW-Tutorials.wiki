@@ -12,3 +12,6 @@
 [Intro to Developing F' Architecture](https://github.com/ETOILES-Lab/F-Prime-FSW-Tutorials/wiki/Intro-to-Developing-F'-Architecture)
 
 [JPL Provided Components](https://github.com/ETOILES-Lab/F-Prime-FSW-Tutorials/wiki/JPL-Provided-Components)
+
+[Custom Components](https://github.com/ETOILES-Lab/F-Prime-FSW-Tutorials/wiki/Create-a-List-of-Custom-Components)
+
