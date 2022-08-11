@@ -16,7 +16,7 @@ We created an image similar to the [Mars Helicopter example](https://github.com/
 
 The image is the current iteration of design after several design reviews including a couple with NASA JPL F Prime team members. Accompanying the visual is a [component definition table](component_definition) that described the use of each component in the context of the PowerSat mission. The bold components in the document are provided by JPL, all others are custom components. The same table is listed at the end of this page in Markdown.
 
-Additionally, the custom components were further defined to indicate port connections and additional details to the internals of each box in [this document](custom_component_definitons). Finally, we used the custom component definitions and the [fprime-visual](https://github.com/fprime-community/fprime-visual) tool to generate a topology which will be described in the [next wiki page](https://github.com/ETOILES-Lab/F-Prime-FSW-Tutorials/wiki/Visualize-Components-using-a-Topology).
+Additionally, the custom components were further defined to indicate port connections and additional details to the internals of each box in [this document](custom_component_definitons). Finally, we used the custom component definitions and the [fprime-visual](https://github.com/fprime-community/fprime-visual) tool to generate a topology which will be described in the [next wiki page](https://github.com/ETOILES-Lab/F-Prime-FSW-Tutorials/wiki/Visualize-Components-using-a-Topology). Note that the documents linked regarding FSW architecture are still in development and will be updated.
 
 | Component Name                 | Component Use/Functionality |
 | ------------------------------ |-|
