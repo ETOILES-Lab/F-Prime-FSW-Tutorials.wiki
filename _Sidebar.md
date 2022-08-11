@@ -10,7 +10,7 @@
 
 [F' Cross Compilation Tutorial](https://github.com/ETOILES-Lab/F-Prime-FSW-Tutorials/wiki/F'-Cross-Compilation-Tutorial)
 
-## F' Design Notes
+## FSW Architecture Design using F'
 [Intro to Developing F' Architecture](https://github.com/ETOILES-Lab/F-Prime-FSW-Tutorials/wiki/Intro-to-Developing-F'-Architecture)
 
 [JPL Provided Components](https://github.com/ETOILES-Lab/F-Prime-FSW-Tutorials/wiki/JPL-Provided-Components)
