@@ -1,9 +1,9 @@
 # Visualize Components using a Topology
 
-[Under Construction]
+After both understanding the ports that exist in the [provided JPL components](https://github.com/ETOILES-Lab/F-Prime-FSW-Tutorials/wiki/JPL-Provided-Components) and loosely defining the ports of our [custom components](https://github.com/ETOILES-Lab/F-Prime-FSW-Tutorials/wiki/Create-a-List-of-Custom-Components), we then decided to visualize our topology. The visualization helps explain the connections to members of the software team, team members of other disciplines, and advisors at design reviews. Visualizations help bridge the gap for students and advisors who are not as familiar with coding languages (cannot interact with the F Prime Prime (FPP) files).
 
-The best reference here is the Ref application and part of the [Math Tutorial](https://github.com/nasa/fprime/blob/devel/docs/Tutorials/MathComponent/Tutorial.md#Updating-the-Ref-Deployment_Visualizing-the-Ref-Topology).
+The best reference to a topology for flight is here is the Ref application and part of the [Math Tutorial](https://github.com/nasa/fprime/blob/devel/docs/Tutorials/MathComponent/Tutorial.md#Updating-the-Ref-Deployment_Visualizing-the-Ref-Topology). The Ref application is great for understanding the connections that are needed between and from [JPL provided F Prime components](https://github.com/ETOILES-Lab/F-Prime-FSW-Tutorials/wiki/JPL-Provided-Components) in addition to the `sdd.md` files described previously.
 
-The Ref application is great for understanding the connections that are needed between and from JPL Provided F Prime components. 
+We used the fprime-layout 6-line style to define components as explained in the [repository wiki](https://github.com/fprime-community/fprime-layout/wiki/Topology-Input). Though the files were tedious to create and are tedious to update, the resulting visuals (using [fprime-visual](https://github.com/fprime-community/fprime-visual) are exceedingly helpful for design and communication. Note that the complex topologies such as the uplink portion are from the [fprime repository directly](https://github.com/nasa/fprime/blob/devel/Svc/Deframer/docs/sdd.md).
 
-[link to topology github]
+Our topology is stored in this [repository](https://github.com/ETOILES-Lab/PowerSat-Topology) with instructions on how to start up the visualization. The topolgy is split into smaller sections focusing on certain functionalities to make the visuals readable. Once we develop FPP code, then the topology can be generated directly using the FPP files. The topology we created should not viewed as complete. It is not at the lowest level and more focused on command and data handling than all connections needed to produce proper functionality. The topology is still in development.
