@@ -7,5 +7,7 @@ The tutorial eventually points you to the [README.md](https://github.com/nasa/fp
 3. Check where they were installed (typically `/usr/bin` or `/bin`): `whereis arm-linux-gnueabihf-gcc`
 4. Use that folder to update the RPI_TOOLCHAIN_DIR variable.
 5. Edit the file `fprime/cmake/toolchain/raspberrypi/cmake`
-    Change line 22 to reflect your new tools directory: `set(RPI_TOOLCHAIN "/usr/bin")`
-    Change line 31 and 32 to reflect new tools directory: `set(CMAKE_C_COMPILER "${RPI_TOOLCHAIN}/arm-linux-gnueabihf-gcc")` and `set(CMAKE_CXX_COMPILER "${RPI_TOOLCHAIN}/arm-linux-gnueabihf-g++")`
+
+    * Change line 22 to reflect your new tools directory: `set(RPI_TOOLCHAIN "/usr/bin")`
+
+    * Change line 31 and 32 to reflect new tools directory: `set(CMAKE_C_COMPILER "${RPI_TOOLCHAIN}/arm-linux-gnueabihf-gcc")` and `set(CMAKE_CXX_COMPILER "${RPI_TOOLCHAIN}/arm-linux-gnueabihf-g++")`
