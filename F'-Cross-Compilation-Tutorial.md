@@ -6,7 +6,7 @@ The tutorial eventually points you to the [README.md](https://github.com/nasa/fp
 
 1. Get the updated compilation tools `sudo apt-get install gcc-arm-linux-gnueabihf`
 2. You also need to get the C++ compilation tools `sudo apt-get install g++-arm-linux-gnueabihf`
-3. Check where they were installed (typically `/usr/bin` or `/bin`): `whereis arm-linux-gnueabihf-gcc`
+3. Check where they were installed (typically `/usr/bin` or `/bin`): `whereis arm-linux-gnueabihf-gcc`. This tutorial is based on both the tools being installed in `/usr/bin/`.
 4. Use that folder to update the RPI_TOOLCHAIN_DIR variable.
 5. Edit the file `fprime/cmake/toolchain/raspberrypi/cmake`
 
