@@ -14,7 +14,7 @@ We created an image similar to the [Mars Helicopter example](https://github.com/
 <img align="center" src="https://github.com/ETOILES-Lab/F-Prime-FSW-Tutorials/blob/main/wiki-images/updated%20powersat%20diagram.png" alt="PowerSat F Prime Components" width="400">
 </p>
 
-The image is the current iteration of design after several design reviews including a couple with NASA JPL F Prime team members. Accompanying the visual is a [component definition table](component_definition) that described the use of each component in the context of the PowerSat mission. The same table is listed below in Markdown.
+The image is the current iteration of design after several design reviews including a couple with NASA JPL F Prime team members. Accompanying the visual is a [component definition table](component_definition) that described the use of each component in the context of the PowerSat mission. The bold components in the document are provided by JPL, all others are custom components. The same table is listed below in Markdown.
 
 | Component Name                 | Component Use/Functionality |
 | ------------------------------ |-|
