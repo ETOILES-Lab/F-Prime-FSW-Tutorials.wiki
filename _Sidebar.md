@@ -8,6 +8,8 @@
 
 [F' Math Component Tutorial](https://github.com/ETOILES-Lab/F-Prime-FSW-Tutorials/wiki/F'-Math-Component-Tutorial)
 
+[F' Cross Compilation Tutorial](https://github.com/ETOILES-Lab/F-Prime-FSW-Tutorials/wiki/F'-Cross-Compilation-Tutorial)
+
 ## F' Design Notes
 [Intro to Developing F' Architecture](https://github.com/ETOILES-Lab/F-Prime-FSW-Tutorials/wiki/Intro-to-Developing-F'-Architecture)
 
